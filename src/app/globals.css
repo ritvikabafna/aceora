@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --desk: #e9eef6;
+  --sheet: #ffffff;
+  --ink: #16213e;
+  --soft-ink: #3a4666;
+  --pen-blue: #2446c8;
+  --rule: #dce6f6;
+  --edge: #8e9dbe;
+  --marker: #ffe066;
+  --examiner-red: #b4234a;
+  --margin: #efa0b4;
+  --improved: #12806a;
+  --improved-light: #bde8dc;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-desk: var(--desk);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-soft-ink: var(--soft-ink);
+  --color-pen-blue: var(--pen-blue);
+  --color-rule: var(--rule);
+  --color-edge: var(--edge);
+  --color-marker: var(--marker);
+  --color-examiner-red: var(--examiner-red);
+  --color-margin: var(--margin);
+  --color-improved: var(--improved);
+  --color-improved-light: var(--improved-light);
+  --font-sans: var(--font-schibsted-grotesk), system-ui, sans-serif;
+  --font-note: var(--font-kalam), cursive;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.sheet {
+  background-color: var(--sheet);
+  border-radius: 3px;
+  box-shadow: 0 10px 28px rgba(22, 33, 62, 0.08);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--pen-blue);
+  outline-offset: 2px;
 }

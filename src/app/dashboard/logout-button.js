@@ -25,7 +25,7 @@ export default function LogoutButton() {
       type="button"
       onClick={handleLogout}
       disabled={isLoggingOut}
-      className="rounded-full border border-zinc-300 bg-white px-5 py-2 text-sm font-medium text-zinc-900 transition-colors hover:bg-zinc-100 disabled:cursor-not-allowed disabled:opacity-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-50 dark:hover:bg-zinc-800"
+      className="inline-flex min-h-[44px] items-center text-[16px] font-medium text-pen-blue underline hover:text-[#1D39A8] disabled:cursor-not-allowed disabled:opacity-50"
     >
       {isLoggingOut ? "Logging out..." : "Log out"}
     </button>
